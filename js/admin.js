@@ -6,7 +6,7 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var view = $('#view');
-  var IMGS = [['phone', 'Smartphone'], ['headphones', 'Headphones'], ['laptop', 'Laptop'], ['console', 'Game console'], ['watch', 'Smart watch'], ['sneaker', 'Sneaker'], ['camera', 'Camera'], ['tablet', 'Tablet'], ['speaker', 'Speaker'], ['box', 'Generic product']];
+  var IMGS = [['phone', 'Smartphone (Galaxy S24)'], ['iphone15', 'iPhone 15'], ['galaxy-a55', 'Samsung Galaxy A55'], ['pixel8', 'Google Pixel 8'], ['redmi-note', 'Xiaomi Redmi Note'], ['headphones', 'Headphones'], ['airpods', 'AirPods Pro'], ['laptop', 'Laptop'], ['macbook', 'MacBook Air'], ['console', 'Game console'], ['watch', 'Garmin watch'], ['apple-watch', 'Apple Watch'], ['sneaker', 'Nike sneaker'], ['adidas-shoe', 'Adidas sneaker'], ['camera', 'Camera'], ['tablet', 'Tablet'], ['speaker', 'Speaker'], ['box', 'Generic product']];
   var AVAIL = ['In stock', 'Low stock', 'Out of stock'];
   var flash = function (m) { try { sessionStorage.setItem('ax:flash', m); } catch (e) {} };
   var back = function (tab) { location.hash = tab; location.reload(); };

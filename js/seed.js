@@ -1,7 +1,7 @@
 /* ArbitrageX seed data. Loaded into localStorage on first visit; "Reset data" in the admin dashboard restores it.
    Admin credentials live in users[0] below. This is a browser-only store: not suitable for real secrets. */
 window.AX_SEED = {
- "version": 1,
+ "version": 2,
  "users": [
   {
    "email": "admin@arbitragex.local",
@@ -423,6 +423,490 @@ window.AX_SEED = {
      "avail": "In stock"
     }
    ]
+  },
+  {
+   "id": "iphone-15",
+   "name": "Apple iPhone 15 128GB",
+   "short": "Apple iPhone 15",
+   "cat": "Phones",
+   "img": "iphone15",
+   "sell": 112000,
+   "sellAt": "Bole Marketplace",
+   "fees": 6720,
+   "other": 1100,
+   "qty": 4,
+   "status": "published",
+   "created": "2026-10-12",
+   "offers": [
+    {
+     "m": "Addis Mart",
+     "price": 88500,
+     "ship": 1500,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Entoto Goods",
+     "price": 91200,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    },
+    {
+     "m": "Merkato Online",
+     "price": 94800,
+     "ship": 800,
+     "rating": 4.5,
+     "avail": "Low stock"
+    },
+    {
+     "m": "Bole Marketplace",
+     "price": 106400,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "iphone-15-pro",
+   "name": "Apple iPhone 15 Pro 256GB",
+   "short": "iPhone 15 Pro 256GB",
+   "cat": "Phones",
+   "img": "iphone15",
+   "sell": 148000,
+   "sellAt": "Bole Marketplace",
+   "fees": 8880,
+   "other": 1400,
+   "qty": 3,
+   "status": "published",
+   "created": "2026-10-18",
+   "offers": [
+    {
+     "m": "Entoto Goods",
+     "price": 119500,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 122800,
+     "ship": 1200,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Habesha Market",
+     "price": 126000,
+     "ship": 1600,
+     "rating": 4.5,
+     "avail": "Low stock"
+    },
+    {
+     "m": "Selam Shop",
+     "price": 116800,
+     "ship": 1800,
+     "rating": 4.2,
+     "avail": "Out of stock"
+    }
+   ]
+  },
+  {
+   "id": "galaxy-a55",
+   "name": "Samsung Galaxy A55 5G 256GB",
+   "short": "Samsung Galaxy A55",
+   "cat": "Phones",
+   "img": "galaxy-a55",
+   "sell": 49500,
+   "sellAt": "Merkato Online",
+   "fees": 3460,
+   "other": 640,
+   "qty": 8,
+   "status": "published",
+   "created": "2026-10-25",
+   "offers": [
+    {
+     "m": "Piassa Outlet",
+     "price": 36200,
+     "ship": 900,
+     "rating": 4.6,
+     "avail": "In stock"
+    },
+    {
+     "m": "Habesha Market",
+     "price": 38400,
+     "ship": 600,
+     "rating": 4.5,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 39900,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Sheger Cart",
+     "price": 41200,
+     "ship": 1100,
+     "rating": 4.3,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "galaxy-s24-ultra",
+   "name": "Samsung Galaxy S24 Ultra 256GB",
+   "short": "Galaxy S24 Ultra",
+   "cat": "Phones",
+   "img": "phone",
+   "sell": 142000,
+   "sellAt": "Bole Marketplace",
+   "fees": 8520,
+   "other": 1280,
+   "qty": 2,
+   "status": "published",
+   "created": "2026-11-02",
+   "offers": [
+    {
+     "m": "Addis Mart",
+     "price": 116400,
+     "ship": 1800,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Entoto Goods",
+     "price": 119200,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    },
+    {
+     "m": "Merkato Online",
+     "price": 124500,
+     "ship": 0,
+     "rating": 4.4,
+     "avail": "Low stock"
+    },
+    {
+     "m": "Bole Marketplace",
+     "price": 134000,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "pixel-8",
+   "name": "Google Pixel 8 128GB",
+   "short": "Google Pixel 8",
+   "cat": "Phones",
+   "img": "pixel8",
+   "sell": 76800,
+   "sellAt": "Bole Marketplace",
+   "fees": 5370,
+   "other": 800,
+   "qty": 5,
+   "status": "published",
+   "created": "2026-11-08",
+   "offers": [
+    {
+     "m": "Habesha Market",
+     "price": 57600,
+     "ship": 1200,
+     "rating": 4.6,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 60800,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Sheger Cart",
+     "price": 62400,
+     "ship": 960,
+     "rating": 4.4,
+     "avail": "In stock"
+    },
+    {
+     "m": "Selam Shop",
+     "price": 56900,
+     "ship": 1600,
+     "rating": 4.2,
+     "avail": "Out of stock"
+    }
+   ]
+  },
+  {
+   "id": "redmi-note-13-pro",
+   "name": "Xiaomi Redmi Note 13 Pro 256GB",
+   "short": "Redmi Note 13 Pro",
+   "cat": "Phones",
+   "img": "redmi-note",
+   "sell": 38400,
+   "sellAt": "Merkato Online",
+   "fees": 2680,
+   "other": 480,
+   "qty": 10,
+   "status": "published",
+   "created": "2026-11-14",
+   "offers": [
+    {
+     "m": "Piassa Outlet",
+     "price": 27500,
+     "ship": 800,
+     "rating": 4.6,
+     "avail": "In stock"
+    },
+    {
+     "m": "Selam Shop",
+     "price": 28800,
+     "ship": 640,
+     "rating": 4.3,
+     "avail": "In stock"
+    },
+    {
+     "m": "Habesha Market",
+     "price": 30400,
+     "ship": 0,
+     "rating": 4.5,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 31800,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "tecno-camon-30-pro",
+   "name": "Tecno Camon 30 Pro 5G 256GB",
+   "short": "Tecno Camon 30 Pro",
+   "cat": "Phones",
+   "img": "galaxy-a55",
+   "sell": 34200,
+   "sellAt": "Merkato Online",
+   "fees": 2390,
+   "other": 480,
+   "qty": 12,
+   "status": "published",
+   "created": "2026-11-20",
+   "offers": [
+    {
+     "m": "Piassa Outlet",
+     "price": 25200,
+     "ship": 700,
+     "rating": 4.5,
+     "avail": "In stock"
+    },
+    {
+     "m": "Sheger Cart",
+     "price": 26400,
+     "ship": 800,
+     "rating": 4.4,
+     "avail": "In stock"
+    },
+    {
+     "m": "Merkato Online",
+     "price": 28200,
+     "ship": 0,
+     "rating": 4.5,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 29100,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "Low stock"
+    }
+   ]
+  },
+  {
+   "id": "airpods-pro-2",
+   "name": "Apple AirPods Pro (2nd Gen, USB-C)",
+   "short": "AirPods Pro 2",
+   "cat": "Audio",
+   "img": "airpods",
+   "sell": 36800,
+   "sellAt": "Bole Marketplace",
+   "fees": 2940,
+   "other": 480,
+   "qty": 9,
+   "status": "published",
+   "created": "2026-11-22",
+   "offers": [
+    {
+     "m": "Entoto Goods",
+     "price": 26800,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 27900,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Habesha Market",
+     "price": 27400,
+     "ship": 960,
+     "rating": 4.5,
+     "avail": "Low stock"
+    },
+    {
+     "m": "Bole Marketplace",
+     "price": 33200,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "macbook-air-m2",
+   "name": "Apple MacBook Air 13\" M2 8GB/256GB",
+   "short": "MacBook Air M2",
+   "cat": "Laptops",
+   "img": "macbook",
+   "sell": 149000,
+   "sellAt": "Bole Marketplace",
+   "fees": 10430,
+   "other": 1600,
+   "qty": 2,
+   "status": "published",
+   "created": "2026-11-26",
+   "offers": [
+    {
+     "m": "Entoto Goods",
+     "price": 116500,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 120800,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Piassa Outlet",
+     "price": 118400,
+     "ship": 3200,
+     "rating": 4.5,
+     "avail": "Low stock"
+    },
+    {
+     "m": "Merkato Online",
+     "price": 127200,
+     "ship": 1600,
+     "rating": 4.4,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "apple-watch-s9",
+   "name": "Apple Watch Series 9 GPS 41mm",
+   "short": "Apple Watch Series 9",
+   "cat": "Wearables",
+   "img": "apple-watch",
+   "sell": 59200,
+   "sellAt": "Bole Marketplace",
+   "fees": 4730,
+   "other": 640,
+   "qty": 5,
+   "status": "published",
+   "created": "2026-12-01",
+   "offers": [
+    {
+     "m": "Habesha Market",
+     "price": 44200,
+     "ship": 960,
+     "rating": 4.6,
+     "avail": "In stock"
+    },
+    {
+     "m": "Addis Mart",
+     "price": 46800,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Entoto Goods",
+     "price": 45600,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    },
+    {
+     "m": "Bole Marketplace",
+     "price": 53400,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    }
+   ]
+  },
+  {
+   "id": "adidas-ultraboost",
+   "name": "Adidas Ultraboost Light (Men's, Size 42)",
+   "short": "Adidas Ultraboost Light",
+   "cat": "Footwear",
+   "img": "adidas-shoe",
+   "sell": 24800,
+   "sellAt": "Merkato Online",
+   "fees": 2240,
+   "other": 480,
+   "qty": 10,
+   "status": "published",
+   "created": "2026-12-04",
+   "offers": [
+    {
+     "m": "Piassa Outlet",
+     "price": 15800,
+     "ship": 960,
+     "rating": 4.6,
+     "avail": "In stock"
+    },
+    {
+     "m": "Entoto Goods",
+     "price": 17600,
+     "ship": 0,
+     "rating": 4.7,
+     "avail": "In stock"
+    },
+    {
+     "m": "Selam Shop",
+     "price": 16400,
+     "ship": 1440,
+     "rating": 4.2,
+     "avail": "Low stock"
+    },
+    {
+     "m": "Bole Marketplace",
+     "price": 20800,
+     "ship": 0,
+     "rating": 4.8,
+     "avail": "In stock"
+    }
+   ]
   }
  ],
  "transactions": [
@@ -669,11 +1153,63 @@ window.AX_SEED = {
    "price": 23840,
    "units": 0,
    "mine": true
+  },
+  {
+   "id": "L-109",
+   "title": "Apple iPhone 15 128GB, factory unlocked",
+   "pid": "iphone-15",
+   "seller": "Bole Electronics",
+   "rating": 4.8,
+   "price": 108500,
+   "units": 6,
+   "mine": false
+  },
+  {
+   "id": "L-110",
+   "title": "Samsung Galaxy A55 5G 256GB, sealed",
+   "pid": "galaxy-a55",
+   "seller": "Addis Tech Hub",
+   "rating": 4.7,
+   "price": 46800,
+   "units": 12,
+   "mine": false
+  },
+  {
+   "id": "L-111",
+   "title": "Xiaomi Redmi Note 13 Pro 256GB",
+   "pid": "redmi-note-13-pro",
+   "seller": "Abay Deals",
+   "rating": 4.6,
+   "price": 36200,
+   "units": 15,
+   "mine": false
+  },
+  {
+   "id": "L-112",
+   "title": "Apple AirPods Pro 2nd Gen, USB-C",
+   "pid": "airpods-pro-2",
+   "seller": "Lalibela & Co.",
+   "rating": 4.7,
+   "price": 34500,
+   "units": 8,
+   "mine": false
   }
  ],
  "watch": {
   "galaxy-s24": {
    "target": 73600,
+   "alert": true
+  },
+  "iphone-15": {
+   "target": 89000,
+   "alert": true
+  },
+  "galaxy-a55": {
+   "target": 37500,
+   "alert": true
+  },
+  "pixel-8": {
+   "target": 56500,
    "alert": true
   },
   "sony-wh1000xm5": {
