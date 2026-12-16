@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Illustration of a game console"><rect width="320" height="240" fill="#eef3fa"/><ellipse cx="160" cy="205" rx="92" ry="9" fill="#0b1b3a" opacity=".08"/>
+  <path d="M128 36c-14 0-22 8-22 22v110c0 18 10 28 26 28h14V36z" fill="#f4f6fb" stroke="#c8d1e2" stroke-width="2"/>
+  <path d="M192 36c14 0 22 8 22 22v110c0 18-10 28-26 28h-14V36z" fill="#f4f6fb" stroke="#c8d1e2" stroke-width="2"/>
+  <rect x="146" y="30" width="28" height="166" rx="8" fill="#1c2b4a"/>
+  <rect x="156" y="52" width="8" height="46" rx="4" fill="#4a79d8"/>
+  <circle cx="160" cy="170" r="6" fill="#33466d"/></svg>

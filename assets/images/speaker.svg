@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Illustration of a portable speaker"><rect width="320" height="240" fill="#eef6f8"/><ellipse cx="160" cy="205" rx="92" ry="9" fill="#0b1b3a" opacity=".08"/>
+  <rect x="82" y="70" width="156" height="104" rx="30" fill="#25405a"/>
+  <rect x="96" y="82" width="128" height="80" rx="22" fill="#33597c"/>
+  <g fill="#9fc1de"><circle cx="118" cy="110" r="3"/><circle cx="134" cy="110" r="3"/><circle cx="150" cy="110" r="3"/><circle cx="166" cy="110" r="3"/><circle cx="182" cy="110" r="3"/><circle cx="198" cy="110" r="3"/>
+  <circle cx="126" cy="126" r="3"/><circle cx="142" cy="126" r="3"/><circle cx="158" cy="126" r="3"/><circle cx="174" cy="126" r="3"/><circle cx="190" cy="126" r="3"/>
+  <circle cx="118" cy="142" r="3"/><circle cx="134" cy="142" r="3"/><circle cx="150" cy="142" r="3"/><circle cx="166" cy="142" r="3"/><circle cx="182" cy="142" r="3"/><circle cx="198" cy="142" r="3"/></g>
+  <path d="M120 70c0-18 80-18 80 0" fill="none" stroke="#25405a" stroke-width="8" stroke-linecap="round"/></svg>

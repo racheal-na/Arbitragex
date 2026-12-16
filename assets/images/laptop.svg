@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Illustration of a laptop"><rect width="320" height="240" fill="#eef6f4"/><ellipse cx="160" cy="205" rx="92" ry="9" fill="#0b1b3a" opacity=".08"/>
+  <rect x="80" y="52" width="160" height="108" rx="9" fill="#26354f"/>
+  <rect x="87" y="59" width="146" height="94" rx="4" fill="#d7e6e1"/>
+  <rect x="97" y="70" width="70" height="8" rx="4" fill="#9fc2b8"/>
+  <rect x="97" y="86" width="104" height="30" rx="5" fill="#b8d4cb"/>
+  <rect x="97" y="124" width="50" height="8" rx="4" fill="#9fc2b8"/>
+  <path d="M60 168h200l-10 16a8 8 0 0 1-7 4H77a8 8 0 0 1-7-4z" fill="#8ea1bd"/>
+  <rect x="140" y="170" width="40" height="5" rx="2.5" fill="#6f829f"/></svg>

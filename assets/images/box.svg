@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Illustration of a product box"><rect width="320" height="240" fill="#f1f4f9"/><ellipse cx="160" cy="205" rx="92" ry="9" fill="#0b1b3a" opacity=".08"/>
+  <path d="M160 40 232 78v84l-72 38-72-38V78z" fill="#c9d4e8"/>
+  <path d="M160 40 232 78l-72 38L88 78z" fill="#dfe7f4"/>
+  <path d="M160 116v84l-72-38V78z" fill="#b3c2dc"/>
+  <path d="M130 58l72 38v22l-14-7V104l-58-31z" fill="#8fa3c6"/></svg>

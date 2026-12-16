@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover Lower Prices. Find Opportunities. Maximize Profits. | ArbitrageX</title>
+<meta name="description" content="ArbitrageX compares identical products across Ethiopian marketplaces, finds the cheapest suppliers and calculates your resale profit in Birr.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="landing" data-page="index">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icons/logo.svg" alt="" width="30" height="30"><span>ArbitrageX</span></a>
+    <button class="icon-btn nav-toggle" type="button" data-toggle="site-nav" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <span class="nav-pill"><a href="#how">How it works</a><a href="#opportunities">Opportunities</a><a href="#categories">Categories</a><a href="#faq">FAQ</a></span>
+      <span class="nav-end"><a href="login.html" data-auth-nav>Sign in</a>
+      <a class="btn btn-primary btn-sm btn-arrow" href="discover.html">Browse products<span class="arrow" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></span>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-panel">
+      <div class="hero-copy">
+        <h1>Find the cheapest supplier in Ethiopia, then see <em>what you would earn reselling</em></h1>
+        <p class="lead">ArbitrageX lines up the same product across Ethiopian online marketplaces and works out your profit in Birr, after shipping, fees and tax.</p>
+        <div class="hero-actions">
+          <form class="search-hero" action="discover.html" method="get" role="search">
+            <div class="input-affix icon-left"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="input" type="search" name="q" placeholder="Galaxy S24, Sony WH-1000XM5" aria-label="Search products"></div>
+            <button class="btn btn-primary btn-lg btn-arrow" type="submit">Search<span class="arrow" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></button>
+          </form>
+          <p class="hero-proof">
+            <span class="proof-stack" aria-hidden="true"><img src="assets/images/phone.jpg" alt=""><img src="assets/images/laptop.jpg" alt=""><img src="assets/images/headphones.jpg" alt=""><img src="assets/images/watch.jpg" alt=""></span>
+            <span><strong><span data-stat="products">0</span> products</strong> tracked across <span data-stat="markets">0</span> marketplaces</span>
+          </p>
+        </div>
+      </div>
+      <div class="logos" aria-label="Marketplaces compared"><span>Compares listings across</span><span data-markets style="display:contents"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="how-h">How arbitrage works</h2><p>Arbitrage means buying a product where it is cheap and selling it where buyers pay more. The hard part is finding the gap and proving the profit. ArbitrageX does both.</p></div>
+    <ol class="steps"><li class="card step"><small>Step 1</small><span class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>Discover</h3><p>Search any product and see every Ethiopian marketplace that lists it, side by side.</p></li><li class="card step"><small>Step 2</small><span class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14"/><path d="m14 4 4 4-4 4"/><path d="M20 16H6"/><path d="m10 20-4-4 4-4"/></svg></span><h3>Compare</h3><p>Spot the cheapest in-stock supplier after shipping, with a seller rating for each.</p></li><li class="card step"><small>Step 3</small><span class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8"/><path d="M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span><h3>Calculate</h3><p>Subtract shipping, fees, VAT and other costs to see real net profit and ROI in Birr.</p></li><li class="card step"><small>Step 4</small><span class="step-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/></svg></span><h3>Track</h3><p>Follow price history and set target prices so you buy at the right moment.</p></li></ol>
+  </div>
+</section>
+
+<section class="section section-alt" id="opportunities" aria-labelledby="opp-h">
+  <div class="wrap">
+    <div class="section-head row"><div><h2 id="opp-h">Featured profitable opportunities</h2><p>The highest return on investment in the catalog right now.</p></div><a class="btn btn-primary btn-arrow" href="opportunities.html">All opportunities<span class="arrow" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+    <div class="opp-grid" data-featured></div>
+  </div>
+</section>
+
+<section class="section" id="categories" aria-labelledby="cat-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="cat-h">Popular product categories</h2><p>Start with categories where price gaps between marketplaces are common.</p></div>
+    <div class="cat-grid" data-cats></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="stats" aria-labelledby="stats-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="stats-h">The platform at a glance</h2><p>Live figures from the current product catalog.</p></div>
+    <div class="stats">
+      <div class="stat"><strong data-stat="products">0</strong><span>Products tracked</span></div>
+      <div class="stat"><strong data-stat="markets">0</strong><span>Marketplaces compared</span></div>
+      <div class="stat"><strong data-stat="potential">ETB 0</strong><span>Identified profit potential</span></div>
+      <div class="stat"><strong data-stat="roi">0%</strong><span>Average ROI on profitable deals</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-wrap">
+    <div class="section-head"><h2 id="faq-h">Questions, answered</h2><p>The basics of price arbitrage and how ArbitrageX works.</p></div>
+    <div class="faq"><details><summary>What is e-commerce arbitrage?</summary><p>Buying a product from the marketplace where it is cheapest and reselling it where buyers pay more. Your profit is the gap between the two prices, minus every cost along the way.</p></details><details><summary>How are profit and ROI calculated?</summary><p>Total investment is purchase price + shipping + marketplace fees + taxes + other expenses. Net profit is selling price minus total investment. ROI is net profit divided by total investment, and margin is net profit divided by selling price.</p></details><details><summary>Where do the prices come from?</summary><p>Prices are the supplier offers recorded in the ArbitrageX admin dashboard. ArbitrageX does not scrape live marketplaces, so prices are indicative and should be confirmed with the seller before you buy.</p></details><details><summary>Does ArbitrageX buy or sell products for me?</summary><p>No. It compares prices and calculates potential profit. Orders and payments happen directly with the marketplaces and sellers.</p></details><details><summary>Which currency is used?</summary><p>Everything is shown in Ethiopian Birr (ETB), including shipping, fees, taxes and profit.</p></details><details><summary>Where is my data stored?</summary><p>Your watchlist, targets, listings and preferences are saved in this browser using local storage. Clearing your browser data removes them.</p></details></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cta-h" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div class="cta">
+      <div><h2 id="cta-h">See what your next flip could earn</h2><p>Browse the catalog, run the profit calculator and set price targets. Everything is priced in Ethiopian Birr.</p></div>
+      <div class="cta-actions"><a class="btn btn-light btn-lg btn-arrow" href="opportunities.html">Find opportunities<span class="arrow" aria-hidden="true"><svg class="icon icon-sm" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a><a class="btn btn-outline btn-lg" href="discover.html">Browse products</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><a class="brand" href="index.html"><img src="assets/icons/logo.svg" alt="" width="30" height="30"><span>ArbitrageX</span></a><p>Discover Lower Prices. Find Opportunities. Maximize Profits. Price intelligence for Ethiopian resellers.</p></div>
+      <nav aria-label="Explore"><h3>Explore</h3><ul><li><a href="discover.html">Discover Products</a></li><li><a href="opportunities.html">Opportunities</a></li><li><a href="calculator.html">Profit Calculator</a></li></ul></nav>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 ArbitrageX · Mekelle, Ethiopia</span><span>All prices in ETB</span></div>
+    <p class="footer-credit"><strong>Rahel Berhane Weldemariam</strong><span>Ugr/195769/17</span><span>Section 1</span></p>
+  </div>
+</footer>
+<script src="js/seed.js"></script>
+<script src="js/db.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

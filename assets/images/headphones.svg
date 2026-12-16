@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Illustration of over-ear headphones"><rect width="320" height="240" fill="#f2eefa"/><ellipse cx="160" cy="205" rx="92" ry="9" fill="#0b1b3a" opacity=".08"/>
+  <path d="M96 128V108a64 64 0 0 1 128 0v20" fill="none" stroke="#2a2f4a" stroke-width="14" stroke-linecap="round"/>
+  <rect x="78" y="112" width="40" height="70" rx="18" fill="#3b3f63"/>
+  <rect x="202" y="112" width="40" height="70" rx="18" fill="#3b3f63"/>
+  <rect x="86" y="124" width="14" height="46" rx="7" fill="#6b70a0"/>
+  <rect x="220" y="124" width="14" height="46" rx="7" fill="#6b70a0"/></svg>

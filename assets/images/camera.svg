@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Illustration of a mirrorless camera"><rect width="320" height="240" fill="#f2f0ea"/><ellipse cx="160" cy="205" rx="92" ry="9" fill="#0b1b3a" opacity=".08"/>
+  <path d="M96 66l10-14h40l8 14z" fill="#2a3550"/>
+  <rect x="68" y="64" width="184" height="102" rx="14" fill="#33415c"/>
+  <rect x="68" y="64" width="184" height="30" rx="14" fill="#2a3550"/>
+  <circle cx="160" cy="118" r="38" fill="#1c2b4a"/>
+  <circle cx="160" cy="118" r="28" fill="#2d4272"/>
+  <circle cx="160" cy="118" r="16" fill="#12203d"/>
+  <circle cx="152" cy="110" r="5" fill="#6d8fd6" opacity=".7"/>
+  <rect x="210" y="74" width="26" height="12" rx="4" fill="#8ea1bd"/>
+  <circle cx="86" cy="80" r="5" fill="#e8553d"/></svg>
